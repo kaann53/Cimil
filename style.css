@@ -1,0 +1,65 @@
+body{
+    margin: 0 auto;
+    width: 900px;
+    text-align: center;
+    background-color: gainsboro;
+    padding-bottom: 60px;
+}
+
+nav{
+    color: black;
+    background-color: #145a32;
+    padding: 15px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+}
+
+nav a{
+    font-size: 18px;
+    color: white;
+    margin: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+.açıklama{
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.menü{
+    display: flex;
+    gap: 24px 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pidemiz{
+    width: 220px;
+}
+
+.pidemiz img{
+    width: 200px;
+    border-radius: 13px;
+    height: 250px;
+}
+
+.menü h2{
+    text-align: center;
+}
+.kahvaltıfoto{
+
+width: 500px;
+height: 300px;
+border-radius: 25px;
+
+
+}
+input, textarea, button {
+    padding: 6px;
+}
+button {
+    background-color: #145a32;
+    color: white;
+    padding: 6px 14px;
+}
